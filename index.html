@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nagareshmareddy Bandi - Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; color: #333; line-height: 1.6; }
+    header { background: #222; color: #fff; padding: 30px 20px; text-align: center; }
+    header h1 { margin: 0; }
+    header p { margin: 5px 0; }
+    main { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    h2 { border-bottom: 2px solid #007acc; padding-bottom: 5px; margin-bottom: 15px; color: #007acc; }
+    .experience, .project, .certification, .education, .skill { 
+      background: #fff; padding: 20px; margin-bottom: 15px; border-radius: 8px; 
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+      transition: all 0.2s ease-in-out;
+    }
+    .experience:hover, .project:hover, .certification:hover, .education:hover, .skill:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+    .experience h3, .project h3, .certification h3, .education h3 { margin-top: 0; }
+    footer { text-align: center; padding: 20px; background: #222; color: #fff; margin-top: 40px; }
+    a { color: #007acc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nagareshmareddy Bandi</h1>
+    <p>Software Engineer | Python Backend Developer</p>
+    <p>Email: reshmabandi1026@gmail.com | Phone: +91 72870 19729 | Location: Hyderabad, India</p>
+    <p>
+      <a href="https://github.com/reshmabandi1028-rgb" target="_blank" rel="noopener noreferrer">GitHub</a> | 
+      <a href="https://linkedin.com/in/nagareshmareddy" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Summary</h2>
+      <p>Software Engineer with 3+ years of professional experience in Linux (RHEL) & Windows and 2+ years in Python backend development, automation, and process optimization. Skilled in developing and deploying RESTful APIs (FastAPI, PostgreSQL, SQLite, Docker) with JWT authentication, modular design, and cloud deployment (Render, GCP). Experienced in scripting, data transformation, and automating workflows for improved efficiency. Strong problem-solving skills with attention to detail, debugging, and performance optimization.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="experience">
+        <h3>Independent Python Developer | Apr 2023 – Present</h3>
+        <ul>
+          <li>Developed a Task Manager REST API using FastAPI, implementing full CRUD operations for tasks with SQLite/PostgreSQL backend.</li>
+          <li>Implemented JWT-based authentication and user-specific task management to ensure secure API endpoints.</li>
+          <li>Containerized the application with Docker and deployed it on Render.</li>
+          <li>Wrote unit tests with pytest, added error handling and logging for maintainability.</li>
+        </ul>
+      </div>
+
+      <div class="experience">
+        <h3>HCL Technologies | Software Engineer | Feb 2022 - Mar 2023</h3>
+        <ul>
+          <li>Improved database and application performance by debugging, modifying, and testing Python applications on Linux & Windows.</li>
+          <li>Resolved memory leaks, multi-threading, and async issues using profiling/debugging tools.</li>
+          <li>Managed Git repositories, conducted peer code reviews, and ensured PEP8 standards.</li>
+          <li>Delivered Python modules ahead of deadlines in Agile/Scrum teams.</li>
+        </ul>
+      </div>
+
+      <div class="experience">
+        <h3>Teleperformance Global Services | Data Analyst | Jan 2020 - Feb 2022</h3>
+        <ul>
+          <li>Worked on Google Cloud project, focusing on Python automation and backend workflow improvements.</li>
+          <li>Developed reusable Python scripts and modular functions to support backend logic and internal tooling.</li>
+          <li>Automated data workflows on GCP, improving efficiency and reducing manual workload.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Task Manager API</h3>
+        <p>Developed a REST API with authentication, PostgreSQL backend, Docker containerization, deployed on Render. Implemented secure user-specific task management with full CRUD functionality.</p>
+        <p><a href="https://github.com/reshmabandi1028-rgb/task-manager-api" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <div class="certification">
+        <ul>
+          <li>HackerRank Python (Basic) & Software Engineer Role – Verified Python, backend logic, and problem-solving skills.</li>
+          <li>IBM Python for Data Science, AI & Development – Applied Python for automation workflows and backend development.</li>
+          <li>IBM Databases and SQL for Data Science with Python – Hands-on Python-driven database management, SQL queries, and backend integration.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="education">
+        <h3>Jawaharlal Nehru Technological University, Kakinada | 2015 - 2019</h3>
+        <p>Bachelor of Technology (B.Tech.), Computer Science | GPA 8.6</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skill">
+        <ul>
+          <li>Languages: Python, C, C++, SQL, Java (basic)</li>
+          <li>Backend & Frameworks: FastAPI, Flask, JWT authentication, CRUD operations</li>
+          <li>Databases: PostgreSQL, SQLite, SQL scripting, Python-driven database management, data transformation</li>
+          <li>Cloud & Deployment: GCP, Render, Docker containerization</li>
+          <li>Tools & DevOps: Git, Postman, pdb, cProfile, memory_profiler, tracemalloc</li>
+          <li>Testing & Documentation: pytest, unittest, ATE, Manual/Sanity Testing, error handling, logging</li>
+          <li>Other Skills: Automation of processes and workflows, debugging, performance optimization, concurrency (multi-threading/async), Agile/Scrum collaboration</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Nagareshmareddy Bandi | Built with ❤️ using GitHub Pages</p>
+  </footer>
+</body>
+</html>
